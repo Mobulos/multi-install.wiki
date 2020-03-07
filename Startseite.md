@@ -1,1 +1,0 @@
-### Willkommen im Multi-Install-Wiki!
